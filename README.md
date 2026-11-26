@@ -1,3 +1,5 @@
+> Žákovský projekt třídy 1.EP, školní rok 2021/22, SPŠ Trutnov. Projekt se už neudržuje.
+
 # Útěk ze Střední průmyslové Shawshank
 
 Top-down bludišťovka s minihrami. Unikněte ze školy, než zazvoní na hodinu!
